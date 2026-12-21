@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "Phishing URL Detector",
+    "version": "1.0.0",
+    "description": "Detect potentially phishing URLs using a LightGBM machine learning model.",
+    "permissions": [
+        "activeTab",
+        "tabs"
+    ],
+    "host_permissions": [
+        "http://127.0.0.1:8000/*"
+    ],
+    "action": {
+        "default_title": "Phishing URL Detector",
+        "default_popup": "popup.html"
+    }
+}

@@ -1,0 +1,35 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and notebook files
+.vscode/
+.ipynb_checkpoints/
+
+# Datasets and processed data
+data/
+*.csv
+!results/*.csv
+
+# Large machine learning models (keep only deployment model)
+models/random_forest_22_www.pkl
+models/xgboost_22_www.pkl
+models/catboost_22_www.pkl
+models/logistic_regression_22_www.pkl
+models/training_times.csv
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db

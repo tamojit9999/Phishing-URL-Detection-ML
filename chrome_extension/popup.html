@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing URL Detector</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <h1>🛡️ Phishing URL Detector</h1>
+            <p>AI-powered website security check</p>
+        </header>
+
+        <section class="website-section">
+            <h2>Current Website</h2>
+            <p id="current-url">Checking current tab...</p>
+        </section>
+
+        <section class="result-card" id="result-card">
+            <div id="status-icon">🔍</div>
+            <h2 id="prediction">Ready to scan</h2>
+            <p id="status-message">
+                Analyze the current website.
+            </p>
+
+            <div class="probability-section">
+                <span>Phishing Probability</span>
+                <strong id="probability">--</strong>
+            </div>
+        </section>
+
+        <section class="manual-section">
+            <label for="manual-url">Enter a URL manually</label>
+
+            <input
+                type="text"
+                id="manual-url"
+                placeholder="https://example.com"
+                autocomplete="off"
+                spellcheck="false"
+            >
+
+            <button id="manual-scan-button" type="button">
+                Scan Entered URL
+            </button>
+        </section>
+
+        <button id="scan-button" type="button">
+            Scan Current Website
+        </button>
+
+        <p class="footer">
+            Powered by LightGBM | 22 URL Features
+        </p>
+
+        <p class="disclaimer">
+            Predictions are estimates, not guarantees of safety.
+        </p>
+
+    </main>
+
+    <script src="popup.js"></script>
+
+</body>
+</html>
